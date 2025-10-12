@@ -1,0 +1,18 @@
+package.sjon- node management file
+playwright.config.js -- playwright configuration
+tests --- we can all playwright tests
+
+Run the tests
+
+npx playwright test
+npx playwright test --headed
+npx playwright show-report
+
+
+
+
+npx playwright test ----run all test on all browser
+npx playwright test MyTest.spec.js --- runs a specific test file
+npx playwright test MyTest.spec.js --- project=chronium ----runs on specific browser
+npx playwright test MyTest.spec.js --- project=chronium--headed
+npx playwright test HomePageTest.spec.js --project=chromium --headed --debug
