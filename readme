@@ -23,4 +23,4 @@ npx playwright test HomePageTest.spec.js --project=chromium --headed --debug
 locator multiple web elements
 --------
 
-const elements=aawait page.$$(locator)
+const elements=await page.$$(locator)

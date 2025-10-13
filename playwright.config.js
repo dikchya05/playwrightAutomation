@@ -1,5 +1,32 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
+// module.exports = {
+//   testDir: './tests',
+// };
+
+
+module.exports = defineConfig({
+  testDir: './tests',
+
+  projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'] },
+    },
+    {
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'] },
+    },
+    {
+      name: 'webkit',
+      use: { ...devices['Desktop Safari'] },
+    },
+  ],
+
+  use: {
+    headless: false, // So you can see the browser
+  },
+});
 
 /**
  * Read environment variables from file.
