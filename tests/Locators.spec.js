@@ -21,6 +21,6 @@ test('Locators', async({page})=>{
 
     ///verify logout link presence
 
-    await page.locator('//a[normalize-space('= 'Log out')
+    // await page.locator('//a[normalize-space('= 'Log out')
 
 })

@@ -16,3 +16,11 @@ npx playwright test MyTest.spec.js --- runs a specific test file
 npx playwright test MyTest.spec.js --- project=chronium ----runs on specific browser
 npx playwright test MyTest.spec.js --- project=chronium--headed
 npx playwright test HomePageTest.spec.js --project=chromium --headed --debug
+
+
+
+
+locator multiple web elements
+--------
+
+const elements=aawait page.$$(locator)
