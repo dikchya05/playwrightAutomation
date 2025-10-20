@@ -24,3 +24,11 @@ locator multiple web elements
 --------
 
 const elements=await page.$$(locator)
+
+
+------- Create the code genereator
+npx playwright codegen --output tests/mytest.spec.js
+
+
+----mobile simulattor
+npx playwright codegen --device "Galaxy S8"
