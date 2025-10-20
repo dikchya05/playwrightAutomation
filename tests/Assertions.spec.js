@@ -16,6 +16,12 @@ test('AssertionsTest', async ({page})=>{
     const logoElement = page.locator('.navbar-brand')
 
 
+
+
+
+
+    
+
     
     await expect(logoElement).toBeVisible()
     
